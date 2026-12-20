@@ -1,6 +1,5 @@
 import { MetadataRoute } from "next";
 import { getGithubProjects } from "@/_lib/github/getGithubProjects";
-import { getCertificates } from "@/_lib/certificates/getCertificates";
 
 const BASE_URL = process.env.NEXTAUTH_URL ?? "https://alexandru-roventa.ro";
 
@@ -12,16 +11,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE_URL}/about`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/projects`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/skills`, changeFrequency: "monthly", priority: 0.6 },
-    { url: `${BASE_URL}/certificates`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/experience`, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE_URL}/cv`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/contact`, changeFrequency: "yearly", priority: 0.5 },
+    { url: `${BASE_URL}/performance`, changeFrequency: "monthly", priority: 0.6 },
   ];
 
-  const [projects, certificates] = await Promise.all([
-    getGithubProjects().catch(() => []),
-    getCertificates({ documentsPerPage: 100 }).catch(() => ({ data: [] })),
-  ]);
+  const projects = await getGithubProjects().catch(() => []);
 
   const projectRoutes: MetadataRoute.Sitemap = projects.map((project) => ({
     url: `${BASE_URL}/projects/${project.slug}`,
@@ -30,12 +26,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  const certificateRoutes: MetadataRoute.Sitemap = certificates.data.map((certificate) => ({
-    url: `${BASE_URL}/certificates/${certificate.slug}`,
-    lastModified: certificate.date ? new Date(certificate.date) : undefined,
-    changeFrequency: "yearly",
-    priority: 0.4,
-  }));
-
-  return [...staticRoutes, ...projectRoutes, ...certificateRoutes];
+  return [...staticRoutes, ...projectRoutes];
 }

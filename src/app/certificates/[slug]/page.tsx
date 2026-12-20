@@ -7,9 +7,11 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const cert = await getCertificateBySlug(params.slug);
-  if (!cert) return { title: "Certificate — Alexandru Roventa" };
+  if (!cert) return { title: "Certificate — Alexandru Roventa", robots: { index: false, follow: false } };
   return {
     title: `${cert.languageLearnt} — ${cert.organization} · Alexandru Roventa`,
+    description: `Certificate in ${cert.languageLearnt} issued by ${cert.organization}, earned by Alexandru Roventa.`,
+    robots: { index: false, follow: false },
   };
 }
 
