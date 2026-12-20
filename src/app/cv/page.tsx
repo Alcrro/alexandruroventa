@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "CV — Alexandru Roventa",
   description:
-    "Curriculum vitae — Full-Stack Developer (MERN / TypeScript). Proiecte SaaS proprii, Node.js, React, MongoDB.",
+    "Curriculum vitae — Full-Stack Developer (MERN / TypeScript). Independent SaaS projects, Node.js, React, MongoDB.",
   openGraph: {
     title: "CV — Alexandru Roventa",
     url: "https://alexandru-roventa.ro/cv",

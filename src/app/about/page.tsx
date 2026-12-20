@@ -5,7 +5,7 @@ import AboutPage from "@/features/about/AboutPage";
 
 export const metadata: Metadata = {
   title: "About — Alexandru Roventa",
-  description: "Full Stack Developer cu experiență în Next.js, React, MongoDB și TypeScript.",
+  description: "Full Stack Developer with experience in Next.js, React, MongoDB and TypeScript.",
   openGraph: {
     title: "About — Alexandru Roventa",
     url: "https://alexandru-roventa.ro/about",

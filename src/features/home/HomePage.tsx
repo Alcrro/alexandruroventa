@@ -14,9 +14,25 @@ const faqSchema = {
   })),
 };
 
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Alexandru Roventa",
+  jobTitle: "Full-Stack Developer",
+  url: "https://alexandru-roventa.ro",
+  sameAs: [
+    "https://www.linkedin.com/in/alexandru-roventa/",
+    "https://github.com/Alcrro",
+  ],
+};
+
 export default function HomePage() {
   return (
     <div className="home-page">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

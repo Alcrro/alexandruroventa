@@ -18,10 +18,14 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXTAUTH_URL ?? "https://alexandru-roventa.ro"),
-  title: "Alexandru Roventa - Home",
-  description: "Home",
+  title: "Alexandru Roventa — Full Stack Developer",
+  description:
+    "Personal portfolio — Full Stack Developer with experience in Next.js, React, MongoDB and TypeScript.",
   icons: {
-    icon: "/public/eu.png",
+    icon: "/eu.png",
+  },
+  twitter: {
+    card: "summary_large_image",
   },
 };
 

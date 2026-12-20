@@ -4,15 +4,14 @@ import HomePage from "@/features/home/HomePage";
 export const metadata: Metadata = {
   title: "Alexandru Roventa — Full Stack Developer",
   description:
-    "Portfolio personal — Full Stack Developer cu experiență în Next.js, React, MongoDB și TypeScript.",
+    "Personal portfolio — Full Stack Developer with experience in Next.js, React, MongoDB and TypeScript.",
   openGraph: {
     title: "Alexandru Roventa — Full Stack Developer",
     description:
-      "Portfolio personal — Full Stack Developer cu experiență în Next.js, React, MongoDB și TypeScript.",
+      "Personal portfolio — Full Stack Developer with experience in Next.js, React, MongoDB and TypeScript.",
     url: "https://alexandru-roventa.ro",
     siteName: "Alexandru Roventa",
-    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Alexandru Roventa" }],
-    locale: "ro_RO",
+    locale: "en_US",
     type: "website",
   },
 };
