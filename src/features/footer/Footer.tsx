@@ -7,7 +7,6 @@ const contactEmails = ["alex.roventa94@gmail.com"];
 const projectLinks = [
   { label: "alexandru-roventa.ro", href: "https://alexandru-roventa.ro/" },
   { label: "lucruri-utile.ro", href: "https://lucruri-utile.ro" },
-  { label: "alcrro.ro", href: "https://alcrro.ro" },
 ];
 
 const socialLinks: { label: string; href: string; icon: React.ReactNode }[] = [
@@ -72,8 +71,21 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="footer-copy">
-        © 2023–{year} Alexandru Roventa. All rights reserved.
+      <div className="footer-bottom">
+        <div className="footer-promo">
+          Looking for web, app or AI development?{" "}
+          <Link
+            href="https://alcrro.ro"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-promo-link"
+          >
+            Visit alcrro.ro
+          </Link>
+        </div>
+        <div className="footer-copy">
+          © 2023–{year} Alexandru Roventa. All rights reserved.
+        </div>
       </div>
     </footer>
   );
