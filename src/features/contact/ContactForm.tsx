@@ -191,9 +191,9 @@ export default function ContactForm() {
             Available for projects
           </motion.div>
 
-          <motion.h1 className="contact-title" variants={fadeUp}>
+          <motion.h2 className="contact-title" variants={fadeUp}>
             Get in touch
-          </motion.h1>
+          </motion.h2>
 
           <motion.p className="contact-subtitle" variants={fadeUp}>
             Have a project in mind or just want to say hello? Feel free to
