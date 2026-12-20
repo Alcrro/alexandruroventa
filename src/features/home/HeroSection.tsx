@@ -56,14 +56,14 @@ export default function HeroSection() {
 						className="hero-name"
 						variants={item}
 					>
-						Alexandru Roventa
+						Alexandru Roventa — Full-Stack Developer
 					</motion.h1>
 
 					<motion.p
 						className="hero-role"
 						variants={item}
 					>
-						Full-Stack Developer · SaaS Products · AI Integration
+						SaaS Products · AI Integration
 					</motion.p>
 
 					<motion.div
